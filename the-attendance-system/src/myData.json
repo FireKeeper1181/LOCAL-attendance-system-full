@@ -1,0 +1,116 @@
+{
+  "students": [
+    {
+      "studentID": "S001",
+      "name": "Alice Smith",
+      "email": "alice.smith@example.com",
+      "program": "Computer Science",
+      "currentSemesterCourse": ["CS101", "MA201"]
+    },
+    {
+      "studentID": "S002",
+      "name": "Bob Johnson",
+      "email": "bob.johnson@example.com",
+      "program": "Software Engineering",
+      "currentSemesterCourse": ["SE305", "DA402"]
+    }
+  ],
+  "administrators": [
+    {
+      "adminID": "A001",
+      "email": "admin@example.com"
+    }
+  ],
+  "lecturers": [
+    {
+      "lecturerID": "L001",
+      "name": "Dr. Carol White",
+      "email": "carol.white@example.com",
+      "courseList": ["CS101", "SE305"]
+    },
+    {
+      "lecturerID": "L002",
+      "name": "Prof. David Green",
+      "email": "david.green@example.com",
+      "courseList": ["MA201", "DA402"]
+    }
+  ],
+  "courses": [
+    {
+      "courseCode": "CS101",
+      "courseName": "Introduction to Programming"
+    },
+    {
+      "courseCode": "MA201",
+      "courseName": "Calculus I"
+    }
+  ],
+  "enrollments": [
+    {
+      "enrollmentID": "E001",
+      "studentID": "S001",
+      "courseCode": "CS101",
+      "sectionID": "SEC001",
+      "status": true
+    },
+    {
+      "enrollmentID": "E002",
+      "studentID": "S002",
+      "courseCode": "SE305",
+      "sectionID": "SEC003",
+      "status": true
+    }
+  ],
+  "sections": [
+    {
+      "sectionID": "SEC001",
+      "courseCode": "CS101",
+      "lecturerID": "L001",
+      "sectionName": "CS101-A"
+    },
+    {
+      "sectionID": "SEC002",
+      "courseCode": "MA201",
+      "lecturerID": "L002",
+      "sectionName": "MA201-B"
+    }
+  ],
+  "qrcodes": [
+    {
+      "qrCodeID": "QR001",
+      "courseCode": "CS101",
+      "dateTime": "2025-07-01T09:00:00Z",
+      "geofenceCoords": [3.1390, 101.6869],
+      "generatedBy": "L001",
+      "isActive": true
+    },
+    {
+      "qrCodeID": "QR002",
+      "courseCode": "MA201",
+      "dateTime": "2025-07-01T11:30:00Z",
+      "geofenceCoords": [3.1395, 101.6875],
+      "generatedBy": "L002",
+      "isActive": false
+    }
+  ],
+  "attendances": [
+    {
+      "attendanceID": "ATT001",
+      "studentID": "S001",
+      "qrCodeID": "QR001",
+      "sectionID": "SEC001",
+      "timeStamp": "2025-07-01T09:05:00Z",
+      "status": true,
+      "isSynced": true
+    },
+    {
+      "attendanceID": "ATT002",
+      "studentID": "S002",
+      "qrCodeID": "QR002",
+      "sectionID": "SEC002",
+      "timeStamp": "2025-07-01T11:35:00Z",
+      "status": false,
+      "isSynced": false
+    }
+  ]
+}

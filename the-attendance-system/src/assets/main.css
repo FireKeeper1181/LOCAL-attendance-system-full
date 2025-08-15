@@ -1,0 +1,9 @@
+html, body, #app {
+  font-family: 'Inter', sans-serif;
+  padding-bottom: 100px;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
